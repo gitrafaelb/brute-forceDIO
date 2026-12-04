@@ -11,3 +11,5 @@ login e senha msf2: msfadmin
 
 ip kali linux: 192.168.75.4
 ip máquina alvo (msf2): 192.168.75.3/24
+
+Também testamos as vulnerabilidades do metasploitable 2 e DVWA.
